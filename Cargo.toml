@@ -1,0 +1,11 @@
+[package]
+name = "keccak_fips202"
+version = "0.1.0"
+edition = "2024"
+
+
+[lib]
+name = "keccak_fips202"
+
+[dependencies]
+hex = "0.4.3"
